@@ -1,0 +1,117 @@
+import math
+
+def main ():
+    print("--- 1 & 2: REAJUSTE SALARIAL ---")
+    salario = float(input("Digite o salário atuaol: "))
+    reajuste = float(input("Digite o percentual de aumento (ex: 25): "))
+    novo_salario = salario + (salario * reajuste / 100)
+    print(f"Novo salário: R$ {novo_salario:.2f}\n")
+
+    print("--- 3: CÁLCULO DE IDADE ---")
+    print("--- 4: RAÇÃO DOS GATOS ---")
+    peso_saco = float(input("Peso do saco de ração (kg): "))
+    gramas_gato = float(input("Ração diária por gato (gramas): "))
+    # 2 gatos * gramas * 5 dias / 1000 para converter em kg
+    restante = peso_saco - ((2 * gramas_gato * 5) / 1000)
+    print(f"Restará no saco após 5 dias: {restante: .2f} kg\n")
+
+    print("--- 5: TROCA DE VALORES (A e B) ---")
+    a = input("Valor de A: ")
+    b = input("Valor de B: ")
+    a, b = b, a # Lógica inversão direta do Python
+    print(f"Agora A vale {a} a B vale {b}/n")
+    
+    print("--- 6: VOLUME CAIXA ---")
+    comp = float(input("Comprimento: "))
+    larg = float(input("Largura"))
+    alt = float(input("Altura"))
+    print(f"Volume de caixa: {com * larg * alt}\n")
+
+    print("--- 7: QUADRADO DA DIFERENÇA ---")
+    val_a = int(input("Valor A: "))
+    val_b = int(input("Valor B: "))
+    print(f"Resultado (A-B)²: {(val_a - val_b)**2}\n")
+
+    print("--- 8: CONVERSÃO DÓLAR -> REAL ---")
+    cotacao = float(input("Cotação do dólar hoje: "))
+    dolares = float(input("Valor em US$: "))
+    print(f"Valor em R$: {dolares * cotacao:.2f}\n")
+
+    print("--- 9: QUADRADO DA SOMA ---")
+    n1 = int(input("A: "))
+    n2 = int(input("B: "))
+    n3 = int(input("C: "))
+    print(f"Resultado (A+B+C)²: {(n1 + n2 + n3)**2}\n")
+
+    print("--- 10: QUATRO OPERAÇÕES ---")
+    num1 = float(input("Valor A: "))
+    num2 = float(input("Valor B: "))
+    print(f"Soma: {num1+num2} | Sub: {num1-num2} | Mult: {num1*num2} | Div: {num1/num2 if num2 != 0 else 'Erro (div por 0)'}\n")
+
+    print("--- 11: VOLUME DA ESFERA ---")
+    raio = float(input("Raio da esfera: "))
+    volume_esfera = (4/3) * 3.14159 * (raio**3)
+    print(f"Volume: {volume_esfera:.2f}\n")
+
+    print("--- 12: SUCESSOR E ANTECESSOR ---")
+    n_int = int(input("Digite um número inteiro: "))
+    print(f"Antecessor: {n_int - 1} | Sucessor: {n_int + 1}")
+
+if __name__ == "__main__":
+    main()
+    ano_nasc = int(input("Ano de nascimento: "))
+    ano_atual = int(input("Ano atuaol: "))
+    anos = ano_atual - ano_nasc
+    print(f"Idade: {anos} anos, {anos*12} meses, {anos*52} semanas ou {anos*365}")
+
+    print("--- 4: RAÇÃO DOS GATOS ---")
+    peso_saco = float(input("Peso do saco de ração (kg): "))
+    gramas_gato = float(input("Ração diária por gato (gramas): "))
+    # 2 gatos * gramas * 5 dias / 1000 para converter em kg
+    restante = peso_saco - ((2 * gramas_gato * 5) / 1000)
+    print(f"Restará no saco após 5 dias: {restante: .2f} kg\n")
+
+    print("--- 5: TROCA DE VALORES (A e B) ---")
+    a = input("Valor de A: ")
+    b = input("Valor de B: ")
+    a, b = b, a # Lógica inversão direta do Python
+    print(f"Agora A vale {a} a B vale {b}/n")
+    
+    print("--- 6: VOLUME CAIXA ---")
+    comp = float(input("Comprimento: "))
+    larg = float(input("Largura"))
+    alt = float(input("Altura"))
+    print(f"Volume de caixa: {com * larg * alt}\n")
+
+    print("--- 7: QUADRADO DA DIFERENÇA ---")
+    val_a = int(input("Valor A: "))
+    val_b = int(input("Valor B: "))
+    print(f"Resultado (A-B)²: {(val_a - val_b)**2}\n")
+
+    print("--- 8: CONVERSÃO DÓLAR -> REAL ---")
+    cotacao = float(input("Cotação do dólar hoje: "))
+    dolares = float(input("Valor em US$: "))
+    print(f"Valor em R$: {dolares * cotacao:.2f}\n")
+
+    print("--- 9: QUADRADO DA SOMA ---")
+    n1 = int(input("A: "))
+    n2 = int(input("B: "))
+    n3 = int(input("C: "))
+    print(f"Resultado (A+B+C)²: {(n1 + n2 + n3)**2}\n")
+
+    print("--- 10: QUATRO OPERAÇÕES ---")
+    num1 = float(input("Valor A: "))
+    num2 = float(input("Valor B: "))
+    print(f"Soma: {num1+num2} | Sub: {num1-num2} | Mult: {num1*num2} | Div: {num1/num2 if num2 != 0 else 'Erro (div por 0)'}\n")
+
+    print("--- 11: VOLUME DA ESFERA ---")
+    raio = float(input("Raio da esfera: "))
+    volume_esfera = (4/3) * 3.14159 * (raio**3)
+    print(f"Volume: {volume_esfera:.2f}\n")
+
+    print("--- 12: SUCESSOR E ANTECESSOR ---")
+    n_int = int(input("Digite um número inteiro: "))
+    print(f"Antecessor: {n_int - 1} | Sucessor: {n_int + 1}")
+
+if __name__ == "__main__":
+    main()
